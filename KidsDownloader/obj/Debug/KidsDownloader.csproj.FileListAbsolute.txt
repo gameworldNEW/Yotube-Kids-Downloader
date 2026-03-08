@@ -1,0 +1,7 @@
+D:\KidsDownloader\KidsDownloader\obj\Debug\KidsDownloader.csprojResolveAssemblyReference.cache
+D:\KidsDownloader\KidsDownloader\bin\Debug\KidsDownloader.exe.config
+D:\KidsDownloader\KidsDownloader\bin\Debug\KidsDownloader.exe
+D:\KidsDownloader\KidsDownloader\bin\Debug\KidsDownloader.pdb
+D:\KidsDownloader\KidsDownloader\bin\Debug\YoutubeExplode.dll
+D:\KidsDownloader\KidsDownloader\obj\Debug\KidsDownloader.exe
+D:\KidsDownloader\KidsDownloader\obj\Debug\KidsDownloader.pdb
